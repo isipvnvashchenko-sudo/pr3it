@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гильдия МПТ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Гильдия МПТ</h1>
+        
+    </header>
+
+    <main class="catalog">
+
+        <div class="card">
+            <div class="highlight">Танк</div>
+            
+            
+            <h3>Стас Буденков</h3>
+            <img src = "https://i.pinimg.com/736x/95/02/31/9502316b1ee53373c7ed0c1cf16dcb77.jpg" alt = "Гав">
+            <p>Доблестный рыцарь, защищающий слабых своей непробиваемой броней и огромным щитом.</p>
+            
+            <ul class="info">
+                <li>Сила: 95</li>
+                <li>Защита: 100</li>
+                <li>Скорость: 40</li>
+                <li>Оружие: Двуручный меч</li>
+            </ul>
+            
+            
+        </div>
+
+        <div class="card card-mage">
+            <div class="highlight">Магия</div>
+            
+            
+            <h3>Буденков Кирилл</h3>
+            <p>Мастер тайных искусств, способный испепелять врагов разрушительными заклинаниями.</p>
+            
+            <ul class="info">
+                <li>Сила: 20</li>
+                <li>Защита: 30</li>
+                <li>Интеллект: 100</li>
+                <li>Оружие: Посох стихий</li>
+            </ul>
+            
+            
+        </div>
+
+        <div class="card card-rogue">
+            <div class="highlight">Скрытность</div>
+            
+            
+            <h3>Буденков Алексей</h3>
+            <p>Неуловимый ассасин, наносящий быстрые и смертельные удары из густой темноты.</p>
+            
+            <ul class="info">
+                <li>Ловкость: 95</li>
+                <li>Скрытность: 100</li>
+                <li>Крит. урон: 85</li>
+                <li>Оружие: Парные кинжалы</li>
+            </ul>
+            
+            
+        </div>
+
+    </main>
+
+</body>
+</html>
